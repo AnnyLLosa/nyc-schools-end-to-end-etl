@@ -88,8 +88,7 @@ Developed a resilient ETL pipeline to clean and load SAT results into a relation
 Finalized the repository structure to reflect professional functionality, ensuring the DBN code serves as a strict Primary Key for relational integrity.
 
 
-**Files:** requirements.txt (including pandas, matplotlib, seaborn, sqlalchemy, and ipykernel), root README.md, and project assets/presentation_schools_pipeline.pdf (It contains your technical presentation and the architecture diagram).
-
+**Files:** requirements.txt (including pandas, matplotlib, seaborn, sqlalchemy, and ipykernel), root README.md, and project assets/presentation_schools_pipeline.pdf (It contains my technical presentation and the architecture diagram).
 
 
 
@@ -97,7 +96,7 @@ Finalized the repository structure to reflect professional functionality, ensuri
 
 
 ## 📚 Project Resources
- - 📄 Dowloand Presentation (https://github.com/user-attachments/files/24600183/Presentacion.-.Schools.Pipeline.pdf)
+ - 📄 Downloand Presentation (https://github.com/user-attachments/files/24600183/Presentacion.-.Schools.Pipeline.pdf)
    
  - 📊 View Architecture Diagram https://www.canva.com/design/DAG-Vboq9Ts/eP688Mj1DHLdSBajNEfuTw/view?utm_content=DAG- Vboq9Ts&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=heba6d41462
    
@@ -108,9 +107,10 @@ Finalized the repository structure to reflect professional functionality, ensuri
 
 
 
+
 ## 📈 Strategic Recommendations
 
 1. **Targeted Expansion:** Prioritize infrastructure investment in Staten Island and Queens, as they handle significantly more students per building than other boroughs.
 
 
-2. **Density-Based Budgeting:** Shift resource allocation to "density-adjusted" funding for boroughs like Staten Island where student loads are nearly triple those of the Bronx.
+2. **Density-Based Budgeting:** Shift resource allocation to "density-adjusted" funding for boroughs like Staten Island, where student loads are nearly triple those of the Bronx.
